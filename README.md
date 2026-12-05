@@ -1,5 +1,13 @@
 # DATCORE (DAT) — Base Mainnet
 
+## DATCORE’s current development priority: Multilingual Affiliate Marketing
+
+**Find partners worldwide. Reach people in their own language.**
+
+AI agents and a large network of bots will work in parallel to find affiliate programs, tailor promotions for local audiences, and track results across markets. Humans and AI will review the strategy and messaging together, checking each other's work.
+
+Our long-term goal is to support hundreds of thousands of affiliate transactions a day worldwide. This means purchases and sign-ups through affiliate programs, not DAT token trades. It is a development goal, not current volume.
+
 **[October 20–21, 2026: English development and validation report](https://github.com/FordPerfect2027/ThreeCore-Wallet/blob/main/docs/DEVELOPMENT_REPORT_2026-10-20_21_EN.md)** — Per-token line counts, implemented changes, mock-wallet experiments, verified CI results, and remaining compatibility limits. Figures are tied to the recorded development snapshot.
 
 **Latest validation:** [Phase 19 — Wallet addition, removal and reconnection](docs/VALIDATION_PHASE19_2026-10-21_EN.md) pins the validated Wallet and retains 46 local-EVM integration cases for this token. Ten diagnostic conditions include stale-choice rejection, cached rediscovery, duplicate-provider refusal and explicit reconnection. Official EIP-6963-only connection and a production recovery UI remain unresolved.
