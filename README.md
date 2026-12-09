@@ -1,12 +1,24 @@
 # DATCORE (DAT) — Base Mainnet
 
-## DATCORE’s current development priority: Multilingual Affiliate Marketing
+## DATCORE’s first revenue experiment: Starting at One Cent
 
 **Find partners worldwide. Reach people in their own language.**
 
-AI agents and a large network of bots will work in parallel to find affiliate programs, tailor promotions for local audiences, and track results across markets. Humans and AI will review the strategy and messaging together, checking each other's work.
+DATCORE's goal has not changed: people and AI work together to find and deliver work that earns revenue worldwide. Multilingual affiliate marketing was the starting point. It remains one path, alongside transaction fees and direct fees for services DATCORE delivers itself. Researching those paths revealed another opportunity: the small, repeatable jobs people and agents need before, during, or after a transaction may be worth paying for on their own.
 
-Our long-term goal is to support hundreds of thousands of affiliate transactions a day worldwide. This means purchases and sign-ups through affiliate programs, not DAT token trades. It is a development goal, not current volume.
+### How the first testnet experiment will work
+
+- **Discover and test in parallel.** DATCORE distributes the search across its AI workers (dots). They look for existing services and unmet needs across the crypto ecosystem, then test multiple candidates side by side. Examples include checking a token's public contract data, reporting a change in liquidity, comparing quotes, and matching a payment to an invoice. These are examples, not a fixed product list or a priority order.
+- **Use US$0.01 per completed service request as the starting reference.** One cent is an experimental pricing benchmark, not a universal price or a claim of existing revenue. At that rate, 100,000 paid completions in a day would represent US$1,000 in gross service revenue before costs. Requests can be counted individually even if billing is aggregated.
+- **Let actual use guide the next round.** People and dots review what customers or other agents use repeatedly and pay for, then improve those services while continuing to explore others. Track completed requests, repeat usage, confirmed and settled receipts, and per-request costs separately. Do not count retries or duplicate receipts as new results. External publication and real spending remain subject to human approval.
+
+The long-term development goal is hundreds of thousands of qualifying outcomes a day worldwide, including affiliate purchases or sign-ups, completed fee-bearing transactions, and paid service requests. These outcomes are not views, posts, or DAT token trades, and the target is not current volume. The first experiment is a guarded testnet plan, not a live paid launch. It does not change DAT’s Base Mainnet contracts or authorize real funds, wallet operations, buybacks, or burns.
+
+### 日本語 — 1セントから始まる収益化
+
+世界で仕事を見つけ、現地の言葉で届け、対価を得る。その目的は変わりません。多言語アフィリエイトを出発点に、取引手数料に加え、情報の照合や変化の通知など、取引の前後にある小さな仕事にも対価を得られる可能性を見つけました。紹介報酬、取引手数料、自社サービスの利用料は、同じ目的に向かう複数の手段です。
+
+初回のテストネットでは、**1件0.01ドル（1セント）**を検証用の基準にします。対象サービスは先に一つに絞りません。Dotsがクリプトの各分野で候補を探し、見つけたものから並行して試します。人間とAIが結果を一緒に見て、繰り返し利用され、対価が支払われる仕事を伸ばしながら、新しい候補も探し続けます。1日数十万件は、購入・申込み・成約や有料サービスの完了などを重複なく数える長期目標で、現在の実績でもDATの売買件数でもありません。
 
 **[October 20–21, 2026: English development and validation report](https://github.com/FordPerfect2027/ThreeCore-Wallet/blob/main/docs/DEVELOPMENT_REPORT_2026-10-20_21_EN.md)** — Per-token line counts, implemented changes, mock-wallet experiments, verified CI results, and remaining compatibility limits. Figures are tied to the recorded development snapshot.
 
