@@ -1,5 +1,22 @@
 # DATCORE (DAT) — Base Mainnet
 
+## SBBC — Shelter-Block-Bond-Chain
+
+**Protect assets and records from emerging threats, and preserve them for the future.**
+
+SBBC is AssetDeploy's guiding design philosophy for the transition from Web2 to Web3. Its name expresses four complementary ideas:
+
+- **Shelter:** a protected space that shields assets and sensitive information from threats, limits unnecessary exposure, and preserves a path to recovery.
+- **Block:** a verifiable unit of record, providing evidence that can be checked independently.
+- **Bond:** a strong, resilient connection between verified records, identities, and protective constraints.
+- **Chain:** a blockchain-based sequence that links records and makes their order and history verifiable.
+
+**Time is a security resource.** AssetDeploy deliberately chose Base as a foundation for this research. Following the Denim upgrade, Base produces native L2 blocks at approximately 0.2-second intervals. This fine-grained cadence supports the exploration of time-based verification, deliberately enforced delays, and protective response windows. A 0.2-second L2 block interval is not equivalent to Ethereum L1 finality; rapid block production alone does not establish security. See [Base documentation on the Denim upgrade](https://docs.base.org/upgrades/denim/migrate-from-flashblocks).
+
+Our principle is that people should be able to delegate tasks to AI without becoming trapped by any single AI, platform, or point of failure. SBBC seeks to combine verifiable records, robust protective constraints, and time-aware safeguards as a foundation for resilient AI collaboration and asset management.
+
+This is a guiding design objective and research direction, not a claim that the proposed SBBC safeguards are fully implemented, independently audited, or immune to attack.
+
 ## DATCORE’s first revenue experiment: Starting at One Cent
 
 **Find partners worldwide. Reach people in their own language.**
